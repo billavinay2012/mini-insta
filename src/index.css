@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: #f0f0f0; /* Light background for the page */
+}
+
+/* 2. Center the main content using a container class  */
+.container {
+  max-width: 680px; /* Max width as suggested by the lab (<= 720px) */
+  margin: 0 auto; /* Centers the content */
+  padding: 0 16px; /* Optional: add horizontal padding on small screens */
+}
+
+/* 3. Add a visible hover state for all button elements  */
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  transition: background-color 0.1s;
+}
+
+button:hover {
+  background-color: #eee; /* Visible background change on hover */
+  border-color: #aaa;
+}
